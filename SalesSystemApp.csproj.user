@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FrmAddEditCustomer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAddEditProduct.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAddEditSupplier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmAddEditUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmBackupRestore.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCategories.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCustomerStatement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmInventoryReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmMainDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPurchaseInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPurchaseReturn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSalesReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSalesReturn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UC_Customers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UC_Dashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UC_POS.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UC_Products.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UC_Reports.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UC_Suppliers.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UC_Users.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
